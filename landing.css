@@ -288,6 +288,36 @@ h1 {
     padding: 2.5rem 0 1.25rem;
 }
 
+.video-demo {
+    display: grid;
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: 1.25rem;
+    align-items: center;
+    padding: 3rem 0 1.25rem;
+}
+
+.video-copy p {
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.video-frame {
+    padding: 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #000000;
+}
+
 .pain-block,
 .solution-block,
 .trust-card {
@@ -437,6 +467,7 @@ h1 {
 @media (max-width: 920px) {
     .hero,
     .pain-solution,
+    .video-demo,
     .who-section,
     .trust-section {
         grid-template-columns: 1fr;
