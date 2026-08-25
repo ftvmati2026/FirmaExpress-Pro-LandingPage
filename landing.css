@@ -81,9 +81,9 @@ a {
 
 .brand img {
     display: block;
-    width: 190px;
-    height: 52px;
-    object-fit: cover;
+    width: 214px;
+    height: 60px;
+    object-fit: contain;
     object-position: center;
     border-radius: 6px;
 }
@@ -232,11 +232,160 @@ h1 {
     box-shadow: var(--shadow);
 }
 
-.hero-visual img {
-    display: block;
-    width: 100%;
+.signature-preview {
+    position: relative;
+    display: grid;
+    min-height: 490px;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid #d7e2f0;
     border-radius: 8px;
-    border: 1px solid var(--border);
+    background:
+        linear-gradient(135deg, rgba(37, 99, 235, 0.08), transparent 48%),
+        #f8fbff;
+}
+
+.preview-topbar,
+.preview-confirmation {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.62rem 0.75rem;
+    border: 1px solid #d7e2f0;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+    color: #1e3a5f;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.preview-topbar {
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+    justify-content: space-between;
+}
+
+.preview-brand i,
+.preview-confirmation i {
+    color: var(--primary);
+}
+
+.preview-secure {
+    color: #047857;
+}
+
+.phone-mockup {
+    position: relative;
+    width: min(72%, 300px);
+    padding: 0.55rem;
+    border: 8px solid #1e293b;
+    border-radius: 32px;
+    background: #1e293b;
+    box-shadow: 0 22px 42px rgba(15, 23, 42, 0.24);
+}
+
+.phone-speaker {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 2;
+    width: 84px;
+    height: 18px;
+    transform: translateX(-50%);
+    border-radius: 0 0 10px 10px;
+    background: #1e293b;
+}
+
+.phone-screen {
+    min-height: 370px;
+    padding: 1.4rem 1rem 1rem;
+    border-radius: 24px;
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.phone-status {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.8rem;
+    color: #64748b;
+    font-size: 0.68rem;
+    font-weight: 800;
+}
+
+.document-label {
+    margin-bottom: 0.5rem;
+    color: #2563eb;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.phone-screen h3 {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.25;
+}
+
+.document-lines {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.document-lines span {
+    height: 7px;
+    border-radius: 99px;
+    background: #e2e8f0;
+}
+
+.document-lines span:nth-child(2) {
+    width: 82%;
+}
+
+.document-lines span:nth-child(3) {
+    width: 68%;
+}
+
+.signature-field {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 78px;
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px dashed #93c5fd;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #475569;
+    font-size: 0.76rem;
+    font-weight: 750;
+}
+
+.signature-field i {
+    color: #2563eb;
+    font-size: 2rem;
+}
+
+.preview-button {
+    width: 100%;
+    min-height: 42px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.preview-confirmation {
+    right: 1rem;
+    bottom: 1rem;
+    color: #047857;
 }
 
 .status-card {
@@ -503,8 +652,16 @@ h1 {
     }
 
     .brand img {
-        width: 172px;
-        height: 47px;
+        width: 190px;
+        height: 54px;
+    }
+
+    .signature-preview {
+        min-height: 440px;
+    }
+
+    .phone-mockup {
+        width: min(76%, 290px);
     }
 
     .use-cases {
