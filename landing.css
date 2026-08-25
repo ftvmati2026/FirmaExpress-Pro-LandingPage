@@ -66,7 +66,7 @@ a {
 .brand,
 .nav-actions,
 .hero-actions,
-.metrics-strip,
+.benefit-banner,
 .status-card,
 .use-cases div,
 .final-cta {
@@ -75,15 +75,17 @@ a {
 }
 
 .brand {
-    gap: 0.75rem;
+    flex: 0 0 auto;
     text-decoration: none;
-    font-size: 1.1rem;
-    font-weight: 800;
 }
 
-.brand i {
-    color: var(--primary);
-    font-size: 1.35rem;
+.brand img {
+    display: block;
+    width: 190px;
+    height: 52px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
 }
 
 .nav-actions {
@@ -152,7 +154,7 @@ main {
     padding: clamp(3rem, 6vw, 5.5rem) 0 2.25rem;
 }
 
-.legal-pill,
+.value-pill,
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -167,7 +169,7 @@ main {
     font-weight: 700;
 }
 
-.legal-pill i {
+.value-pill i {
     color: var(--success);
 }
 
@@ -199,43 +201,26 @@ h1 {
     margin-bottom: 1.25rem;
 }
 
-.metrics-strip {
-    flex-wrap: wrap;
-    gap: 0.75rem;
+.benefit-banner {
+    gap: 0.7rem;
+    max-width: 640px;
     margin-top: 1.4rem;
-}
-
-.metrics-strip div {
-    min-width: 138px;
-    padding: 0.95rem 1rem;
+    padding: 0.9rem 1rem;
     border: 1px solid var(--border);
     border-radius: 8px;
-    background: var(--surface);
+    background: var(--surface-soft);
 }
 
-.metrics-strip strong {
-    display: block;
-    color: #ffffff;
-    font-size: 1.8rem;
-    line-height: 1;
+.benefit-banner i {
+    flex: 0 0 auto;
+    color: var(--success);
+    font-size: 1.1rem;
 }
 
-:root[data-theme="light"] .metrics-strip strong {
-    color: var(--primary-strong);
-}
-
-.metrics-strip small {
-    color: currentColor;
-    font-size: 0.88rem;
-}
-
-.metrics-strip span {
-    display: block;
-    margin-top: 0.3rem;
+.benefit-banner p {
+    margin: 0;
     color: var(--muted);
-    font-size: 0.84rem;
     font-weight: 700;
-    text-transform: uppercase;
 }
 
 .hero-visual {
@@ -444,7 +429,13 @@ h1 {
 
 .final-cta h2 {
     max-width: 720px;
+    margin-bottom: 0.65rem;
+}
+
+.final-cta p {
+    max-width: 720px;
     margin-bottom: 0;
+    color: var(--muted);
 }
 
 .whatsapp-float {
@@ -506,9 +497,14 @@ h1 {
         display: none;
     }
 
-    .metrics-strip div,
+    .benefit-banner,
     .use-cases div {
         min-width: 100%;
+    }
+
+    .brand img {
+        width: 172px;
+        height: 47px;
     }
 
     .use-cases {

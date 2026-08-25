@@ -5,43 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FirmaExpress Pro - Firmas electrónicas sin traslados</title>
     <meta name="description" content="Tus clientes firman PDFs desde un link de WhatsApp, sin imprimir, escanear, descargar apps ni moverse de su casa.">
+    <script>
+        if (window.location.hostname === 'ftvmati2026.github.io') {
+            const redirect = document.createElement('meta');
+            redirect.httpEquiv = 'refresh';
+            redirect.content = '0; url=https://firmaexpressweb.vercel.app/';
+            document.head.appendChild(redirect);
+        }
+    </script>
     <link rel="stylesheet" href="landing.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <nav class="site-nav">
-        <a href="#inicio" class="brand">
-            <i class="fa-solid fa-file-signature"></i>
-            <span>FirmaExpress Pro</span>
+        <a href="#inicio" class="brand" aria-label="Ir al inicio">
+            <img src="assets/firma-express-pro-logo.jpg" alt="Firma Express Pro Logo">
         </a>
         <div class="nav-actions">
             <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar tema">
                 <i class="fa-solid fa-sun"></i>
             </button>
             <a href="https://ftvmati2026.github.io/FirmaExpress-Pro/login.html" class="btn btn-ghost">Iniciar sesión</a>
-            <a href="https://wa.me/5492612404479?text=Hola%20Mati,%20quiero%20contratar%20FirmaExpress%20Pro" target="_blank" class="btn btn-primary">Contratar</a>
+            <a href="https://wa.me/5492612404479?text=Hola%2C%20me%20interesa%20obtener%20informaci%C3%B3n%20comercial%20para%20contratar%20Firma%20Express%20Pro%20en%20mi%20empresa." target="_blank" class="btn btn-primary">Contratar</a>
         </div>
     </nav>
 
     <main id="inicio">
         <section class="hero">
             <div class="hero-copy">
-                <span class="legal-pill"><i class="fa-solid fa-scale-balanced"></i> Firma electrónica válida - Art. 5, Ley 25.506</span>
+                <span class="value-pill"><i class="fa-solid fa-shield-halved"></i> Validez Digital Global | Seguridad y Trazabilidad Empresarial</span>
                 <h1>Que tus clientes firmen sin imprimir, sin escanear y sin ir hasta tu oficina.</h1>
                 <p class="hero-lead">FirmaExpress Pro reemplaza el circuito lento de "te mando el PDF, imprimilo, firmalo, sacale foto y reenviámelo" por un link de WhatsApp que se firma en menos de 1 minuto.</p>
                 <div class="hero-actions">
-                    <a href="https://wa.me/5492612404479?text=Hola%20Mati,%20quiero%20ver%20una%20demo%20de%20FirmaExpress%20Pro" target="_blank" class="btn btn-primary btn-large">
-                        <i class="fa-brands fa-whatsapp"></i> Pedir demo por WhatsApp
+                    <a href="https://wa.me/5492612404479?text=Hola%2C%20me%20interesa%20obtener%20informaci%C3%B3n%20comercial%20para%20contratar%20Firma%20Express%20Pro%20en%20mi%20empresa." target="_blank" class="btn btn-primary btn-large">
+                        <i class="fa-brands fa-whatsapp"></i> Solicitar Asesoría
                     </a>
                     <a href="#video-demo" class="btn btn-outline btn-large">
-                        <i class="fa-solid fa-circle-play"></i> Ver video
+                        <i class="fa-solid fa-circle-play"></i> Ver Demostración
                     </a>
                 </div>
-                <div class="metrics-strip" aria-label="Indicadores principales">
-                    <div><strong>30<small>seg</small></strong><span>tiempo promedio</span></div>
-                    <div><strong>0<small>apps</small></strong><span>instalaciones</span></div>
-                    <div><strong>100<small>%</small></strong><span>Art. 5, Ley 25.506</span></div>
+                <div class="benefit-banner" aria-label="Beneficios principales">
+                    <i class="fa-solid fa-bolt"></i>
+                    <p>Máxima Eficiencia y Simplicidad: Firmas en segundos, 100% en la nube y sin necesidad de instalar aplicaciones.</p>
                 </div>
             </div>
 
@@ -87,57 +93,60 @@
                 <p>En pocos minutos vas a ver el recorrido completo: cargar el documento, generar el link, enviarlo al cliente y recibir el PDF firmado.</p>
             </div>
             <div class="video-frame">
-                <video controls preload="metadata" playsinline poster="hero_landing.png">
+                <video controls preload="metadata" playsinline poster="assets/firma-express-pro-logo.jpg">
                     <source src="assets/demo-firmaexpress-pro.mp4" type="video/mp4">
-                    Tu navegador no puede reproducir este video. Podés solicitar la demo por WhatsApp.
+                    Tu navegador no puede reproducir este video. Podés solicitar información comercial por WhatsApp.
                 </video>
             </div>
         </section>
 
         <section class="who-section">
             <div class="section-copy">
-                <span class="eyebrow">Para entidades que necesitan avanzar trámites</span>
-                <h2>Indispensable para estudios, escribanías, escuelas y empresas.</h2>
+                <span class="eyebrow">Para entidades que necesitan avanzar trámites sin demoras.</span>
+                <h2>Ideal para organizaciones que necesitan firmas rápidas.</h2>
+                <p>Ideal para estudios jurídicos, escribanías, clínicas, sanatorios, hospitales, estudios contables, aseguradoras, inmobiliarias, PYMEs, emprendedores y toda institución que necesite que sus clientes firmen documentos de forma rápida y legal. 🚀</p>
                 <p>Cuando el documento vuelve firmado al panel, tu equipo puede seguir el trámite sin perseguir clientes ni coordinar horarios para una firma presencial.</p>
             </div>
             <div class="use-cases">
                 <div><i class="fa-solid fa-scale-balanced"></i><span>Estudios jurídicos</span></div>
                 <div><i class="fa-solid fa-pen-nib"></i><span>Escribanías</span></div>
                 <div><i class="fa-solid fa-calculator"></i><span>Estudios contables</span></div>
-                <div><i class="fa-solid fa-school"></i><span>Escuelas</span></div>
-                <div><i class="fa-solid fa-hospital"></i><span>Clínicas</span></div>
-                <div><i class="fa-solid fa-building"></i><span>Empresas</span></div>
+                <div><i class="fa-solid fa-hospital"></i><span>Clínicas y sanatorios</span></div>
+                <div><i class="fa-solid fa-building"></i><span>PYMEs y empresas</span></div>
+                <div><i class="fa-solid fa-house"></i><span>Inmobiliarias</span></div>
+                <div><i class="fa-solid fa-shield-halved"></i><span>Aseguradoras</span></div>
+                <div><i class="fa-solid fa-rocket"></i><span>Emprendedores</span></div>
             </div>
         </section>
 
         <section class="trust-section">
             <div class="trust-card">
-                <i class="fa-solid fa-shield-halved"></i>
-                <h3>Respaldo legal claro</h3>
-                <p>FirmaExpress Pro trabaja con firma electrónica reconocida por el Art. 5 de la Ley 25.506.</p>
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Simplicidad Multiplataforma (Cero Instalaciones)</h3>
+                <p>El cliente firma directamente desde cualquier celular, tablet o computadora. No requiere instalar aplicaciones, crear cuentas ni descargar ningún archivo.</p>
             </div>
             <div class="trust-card">
                 <i class="fa-solid fa-fingerprint"></i>
-                <h3>Rastro de auditoría</h3>
-                <p>El sistema registra fecha, hora, firmante y datos técnicos como IP cuando el navegador lo permite.</p>
+                <h3>Trazabilidad y Registro Digital</h3>
+                <p>El sistema genera un registro preciso con fecha, hora, datos del firmante y parámetros técnicos para garantizar un seguimiento transparente del documento.</p>
             </div>
             <div class="trust-card">
-                <i class="fa-solid fa-display"></i>
-                <h3>Cualquier dispositivo</h3>
-                <p>El cliente puede firmar desde celular, tablet o computadora, sin instalar aplicaciones.</p>
+                <i class="fa-solid fa-link"></i>
+                <h3>Agilidad e Integración</h3>
+                <p>Convierte procesos de firma lentos en un enlace rápido que el cliente resuelve en menos de un minuto desde su navegador preferido.</p>
             </div>
         </section>
 
         <section class="final-cta">
             <div>
-                <span class="eyebrow">Menos fricción, más documentos firmados</span>
-                <h2>Convertí cada firma pendiente en un link que se resuelve en minutos.</h2>
+                <h2>Optimiza tus procesos de firma y acelera el cierre de tus acuerdos hoy.</h2>
+                <p>Transforma cada documento pendiente en un enlace seguro que tus clientes firman en minutos, desde cualquier lugar del mundo.</p>
             </div>
-            <a href="https://wa.me/5492612404479?text=Hola%20Mati,%20quiero%20contratar%20FirmaExpress%20Pro" target="_blank" class="btn btn-primary btn-large">Hablar con Matías</a>
+            <a href="https://wa.me/5492612404479?text=Hola%2C%20me%20interesa%20obtener%20informaci%C3%B3n%20comercial%20para%20contratar%20Firma%20Express%20Pro%20en%20mi%20empresa." target="_blank" class="btn btn-primary btn-large">Solicitar Asesoría Comercial</a>
         </section>
     </main>
 
-    <a href="https://wa.me/5492612404479?text=Hola%20Mati,%20quiero%20contratar%20FirmaExpress%20Pro" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <a href="https://wa.me/5492612404479?text=Hola%2C%20me%20interesa%20obtener%20informaci%C3%B3n%20comercial%20para%20contratar%20Firma%20Express%20Pro%20en%20mi%20empresa." class="whatsapp-float" target="_blank" aria-label="WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
