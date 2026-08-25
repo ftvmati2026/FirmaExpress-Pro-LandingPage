@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,12 +20,9 @@
 <body>
     <nav class="site-nav">
         <a href="#inicio" class="brand" aria-label="Ir al inicio">
-            <img src="assets/firma-express-pro-logo-header.jpg" alt="Firma Express Pro Logo">
+            <img src="assets/firma-express-pro-logo-transparent.png" alt="Firma Express Pro Logo">
         </a>
         <div class="nav-actions">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar tema">
-                <i class="fa-solid fa-sun"></i>
-            </button>
             <a href="https://ftvmati2026.github.io/FirmaExpress-Pro/login.html" class="btn btn-ghost">Iniciar sesión</a>
             <a href="https://wa.me/5492612404479?text=Hola%2C%20me%20interesa%20obtener%20informaci%C3%B3n%20comercial%20para%20contratar%20Firma%20Express%20Pro%20en%20mi%20empresa." target="_blank" class="btn btn-primary">Contratar</a>
         </div>
@@ -51,36 +48,8 @@
                 </div>
             </div>
 
-            <div class="hero-visual" aria-label="Vista previa de firma electrónica">
-                <div class="signature-preview" aria-label="Interfaz de firma digital en un teléfono">
-                    <div class="preview-topbar">
-                        <span class="preview-brand"><i class="fa-solid fa-signature"></i> Firma Express Pro</span>
-                        <span class="preview-secure"><i class="fa-solid fa-shield-halved"></i> Seguro</span>
-                    </div>
-                    <div class="phone-mockup">
-                        <div class="phone-speaker"></div>
-                        <div class="phone-screen">
-                            <div class="phone-status"><span>9:41</span><i class="fa-solid fa-signal"></i></div>
-                            <p class="document-label">Documento pendiente</p>
-                            <h3>Acuerdo de prestación de servicios</h3>
-                            <div class="document-lines"><span></span><span></span><span></span></div>
-                            <div class="signature-field">
-                                <span>Tu firma</span>
-                                <i class="fa-solid fa-signature"></i>
-                            </div>
-                            <button type="button" class="preview-button"><i class="fa-solid fa-check"></i> Confirmar firma</button>
-                        </div>
-                    </div>
-                    <div class="preview-confirmation"><i class="fa-solid fa-circle-check"></i><span>Firma enviada correctamente</span></div>
-                </div>
-                <div class="status-card status-card-top">
-                    <i class="fa-solid fa-link"></i>
-                    <span>Link enviado por WhatsApp</span>
-                </div>
-                <div class="status-card status-card-bottom">
-                    <i class="fa-solid fa-check"></i>
-                    <span>Documento firmado y auditado</span>
-                </div>
+            <div class="hero-visual" aria-label="Persona revisando un documento firmado desde su teléfono">
+                <img src="assets/hero-firmaexpress-pro.jpg" alt="Firma de documento digital desde un teléfono">
             </div>
         </section>
 
@@ -171,23 +140,6 @@
     </a>
 
     <script>
-        const html = document.documentElement;
-        const themeToggle = document.getElementById('themeToggle');
-        const savedTheme = localStorage.getItem('landing-theme') || 'dark';
-
-        function setTheme(theme) {
-            html.setAttribute('data-theme', theme);
-            localStorage.setItem('landing-theme', theme);
-            themeToggle.innerHTML = theme === 'dark'
-                ? '<i class="fa-solid fa-sun"></i>'
-                : '<i class="fa-solid fa-moon"></i>';
-        }
-
-        setTheme(savedTheme);
-        themeToggle.addEventListener('click', () => {
-            setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-        });
-
         document.querySelectorAll('a[href^="#"]').forEach((link) => {
             link.addEventListener('click', (event) => {
                 const target = document.querySelector(link.getAttribute('href'));
